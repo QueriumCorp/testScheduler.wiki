@@ -1,0 +1,33 @@
+# Introduction
+Test scheduler is a systemd service on swProd00.
+
+# Location
+Test scheduler is located at `/home/webappuser/evan/repos/testScheduler`
+
+# Installation
+Follow these steps to create a systemd service for the test scheduler.
+
+1. Create a symbolic link
+  > `sudo ln -s /home/webappuser/evan/repos/testScheduler/main.py /usr/local/bin/testScheduler`
+2. Make the scheduler executable
+  > `sudo chmod +x /home/webappuser/evan/repos/testScheduler/main.py`
+3. Copy the service unit file to the following locations
+  > `sudo cp /home/webappuser/evan/repos/testScheduler/testScheduler.service /lib/systemd/system/`
+
+  > `sudo cp /home/webappuser/evan/repos/testScheduler/testScheduler.service /etc/systemd/system/`
+4. Change the service file permission
+  > `sudo chmod 644 /etc/systemd/system/testScheduler.service`
+
+# Service commands
+* Start
+  > `sudo systemctl start testScheduler`
+* Restart
+  > `sudo systemctl restart testScheduler`
+* Stop
+  > `sudo systemctl stop testScheduler`
+* Status
+  > `sudo systemctl status testScheduler`
+
+# Service log
+* Check the log
+  > `sudo journalctl -u testScheduler.service`
