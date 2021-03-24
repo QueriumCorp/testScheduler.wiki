@@ -41,7 +41,7 @@ Follow these steps to create a systemd service for the test scheduler.
 * If the test scheduler service doesn't start after installation, make sure the location of the python3 is right in `/home/webappuser/evan/repos/testScheduler/testScheduler.service`. Follow step 3 and 4 in Installation. daemon-reload may be need as well.
 To check the python3 location on swProd00
 1. `$ ssh swProd00`
-2. `$ Type python3`
+2. `$ type python3`
 
 * After updating an unit file, daemon may need to reloaded
   > `$ sudo systemctl daemon-reload`
