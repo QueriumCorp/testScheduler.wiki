@@ -1,6 +1,10 @@
+The settings options in 
+
+scheduleTest[jiraReq_Association, **settings_Association:<||>**]:
+
 ```Mathematica
 <|
-  "name"->mkName[], (* Test name. If not given defaults to a current timestamp. *)
+  "name"->mkName[], (* Test name. If not given, it defaults to a current timestamp. *)
   "author"->"maria@querium.com", (* Tester's email address for sending notification. Default is Maria's email. *)
   "gradeStyle"->"gradeBasicAlgebra", (* NOT USED *) 
   "policies"->"$A1$", (* NOT USED *)
