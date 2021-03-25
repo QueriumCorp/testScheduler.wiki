@@ -2,7 +2,7 @@ To schedule a test based on JQL, call the following Mathematica function
 
 `scheduleTest[jiraReq_Association, settings_Association:<||>]`, where `jiraReq` contains a JQL string for Jira and `settings` specifies the test configuration. 
 
-When scheduling tests based on JQL, make sure the query is for retrieving QUES IDs. The JQL string is the same as what you would use at querium.atlassian.net/issues in the advanced mode. All double quotes in the query must be skipped by **backslash (\\)**. The api responds with a list of QUES IDs retrieved from the JQL.   
+When scheduling tests based on JQL, make sure the query is for retrieving QUES IDs. These QUES IDs will be used for creating the test. The JQL string is the same as what you would use at querium.atlassian.net/issues in the advanced mode. All double quotes in the query must be skipped by **backslash (\\)**.    
 
 Example:
 ```Mathematica
