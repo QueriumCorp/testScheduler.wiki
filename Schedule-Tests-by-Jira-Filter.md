@@ -7,7 +7,7 @@ When scheduling tests based on a Jira filter, make sure the filter is for retrie
 Example:
 ```Mathematica
   scheduleTest[
-    <|"filter"->"aFilterNameInJira"|>, 
+    <|"useFilter"->"aFilterNameInJira"|>, 
     <|
       "name"->"testRunQuestion",
       "author"->"maria@querium.com",
