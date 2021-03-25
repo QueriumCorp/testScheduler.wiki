@@ -1,6 +1,6 @@
 To schedule a test based on paths, call the following Mathematica function
 
-`scheduleTest[jiraReq_Association, settings_Association:<||>]`, where `jiraReq` contains a list of path IDs and `settings` is a configuration of the test. 
+`scheduleTest[jiraReq_Association, settings_Association:<||>]`, where `jiraReq` contains a list of path IDs and `settings` specifies the test configuration. 
 
 Example:
 ```Mathematica
@@ -9,8 +9,8 @@ Example:
     <|
       "name"->"testRunPath",
       "author"->"maria@querium.com",
-      "gitBranch"->"dev",
-      "gitHash"->"d12852ff4eb1cd4117f86ce99e3e0f5fd6ca5445"
+      "gitBranch"->"mr-dev",
+      "gitHash"->"4889298c3218f2dc0ea231d07340b8f7dc5942d3"
     |>
   ]
 ```
