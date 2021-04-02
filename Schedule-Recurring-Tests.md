@@ -14,7 +14,7 @@ Example:
       "name"->"weeklyRecurringTest",
       "author"->"maria@querium.com",
       "gitBranch"->"mr-dev",
-      "rrule"->"WEEKLY"
+      "rrule"->"FREQ=WEEKLY"
     |>
   ]
 ```
