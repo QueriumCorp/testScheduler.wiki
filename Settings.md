@@ -17,6 +17,6 @@ scheduleTest[jiraReq_Association, **settings_Association:<||>**]:
   "gitHash"->"latest", (* Specify a git hash in the branch. Default is "latest". HIGHLY RECOMMEND TO USE A SPECIFIC HASH! *)
   "mmaVersion"->"11.1", (* NOT USED *)
   "timeOutTime"->60, (* NOT USED *)
-  "rrule"->"", (* recurrence options: DAILY(1 day), WEEKLY(7), MONTHLY(30), YEARLY(365) *)
+  "rrule"->"", (* recurrence options: "FREQ=DAILY" for every 1 day, "FREQ=WEEKLY" for every 7 days, "FREQ=MONTHLY" for 30, "FREQ=YEARLY" for 365 *)
 |>
 ```
