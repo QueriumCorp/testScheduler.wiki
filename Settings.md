@@ -15,7 +15,7 @@ scheduleTest[jiraReq_Association, **settings_Association:<||>**]:
   "limitPathTime"->3600, (* Kill a path-test after 3600 seconds (60 minutes) *)
   "gitBranch"->"dev", (* Specify a GitHub branch. Default is "dev" *)
   "gitHash"->"latest", (* Specify a git hash in the branch. Default is "latest". HIGHLY RECOMMEND TO USE A SPECIFIC HASH! *)
-  "mmaVersion"->"11.1", (* NOT USED *)
+  "mmaVersion"->"11.1", (* Specify a Mathematica version a test is scheduled to run. It defaults to 11.1 *)
   "timeOutTime"->60, (* NOT USED *)
   "rrule"->"", (* recurrence options: "FREQ=DAILY" for every 1 day, "FREQ=WEEKLY" for every 7 days, "FREQ=MONTHLY" for 30, "FREQ=YEARLY" for 365 *)
 |>
