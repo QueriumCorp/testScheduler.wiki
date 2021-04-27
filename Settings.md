@@ -9,7 +9,7 @@ scheduleTest[jiraReq_Association, **settings_Association:<||>**]:
   "gradeStyle"->"gradeBasicAlgebra", (* NOT USED *) 
   "policies"->"$A1$", (* NOT USED *)
   "skipStatuses"->{"invalid"}, (* Exclude paths that have any of these status *)
-  "limitPaths"->-1, (* Limit number of paths in a question. -1 indicates all paths in a question. This setting doesn't apply for testing based on paths *)
+  "limitPaths"->-1, (* Limit number of paths in a question. If a question has more paths than <limitPaths>, randomly sample <limitPaths> of them. -1 indicates all paths in a question. This setting doesn't apply for testing based on paths *)
   "limitStepTime"->1800, (* NOT USED *)
   "limitSteps"->-1, (* NOT USED *)
   "limitPathTime"->3600, (* Kill a path-test after 3600 seconds (60 minutes) *)
