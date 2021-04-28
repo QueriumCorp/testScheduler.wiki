@@ -10,7 +10,7 @@ Example:
       "name"->"testRunPath",
       "author"->"maria@querium.com",
       "gitBranch"->"mr-dev",
-      "gitHash"->"4889298c3218f2dc0ea231d07340b8f7dc5942d3"
+      "gitHash"->"4889298c3218f2dc0ea231d07340b8f7dc5942d3",
       "mmaVersion"->11.2
     |>
   ]
