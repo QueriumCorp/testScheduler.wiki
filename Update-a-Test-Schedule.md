@@ -9,7 +9,6 @@ We have the testScheduler service. It runs every 10 minutes to schedule any "pen
  
 Field names and corresponding values in the testSchedule table:
 * `modScheduleTest[id_Integer, "name", "someName"]`
-* `modScheduleTest[id_Integer, "name", "someName"]`
 * `modScheduleTest[id_Integer, "jira", <|"questions"->{"QUES-6048","QUES-11413","QUES-12850"}|>]` (* the value is same as scheduling tests *)
 * `modScheduleTest[id_Integer, "author", "someEmail@querium.com"]`
 * `modScheduleTest[id_Integer, "gradeStyle", "someString"]`
