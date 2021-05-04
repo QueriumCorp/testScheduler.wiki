@@ -56,4 +56,21 @@ Create a recurring test that runs every month based on paths
     |>
   ]
 ```
+
+## New Sample Set on Each Recurring Run
+If a question has a lot of paths, you can sample its paths using the "limitPaths" configuration. For recurring tests, the same sample paths are tested on each run by default. If you want to sample a new set on each recurring run, use the "NEWSAMPLEON" configuration as shown below.
+
+```Mathematica
+scheduleTest[
+    <|"questions"->{"QUES-6018"}|>, 
+    <|
+      "name"->"ebNewSampleOnEachRun",
+      "author"->"rower.for.life@gmail.com",
+      "gitBranch"->"dev",
+      "rrule"->"FREQ=DAILY;INTERVAL=1;NEWSAMPLEON=TRUE",
+      "limitPaths"->5
+    |>
+  ]
+```
+
 More `settings` options can be found at https://github.com/QueriumCorp/testScheduler/wiki/Settings
