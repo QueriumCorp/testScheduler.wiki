@@ -20,7 +20,7 @@ This instruction helps you to set up a local-dev environment for testScheduler.
    > `$ pip install -r requirements.txt`
 1. ..... CODING .....
 1. *If you install any additional modules for the project, update the requirements.txt. Important: read the footnote!
-   > `$ pip freeze > requiremetns.txt`
+   > `$ pip freeze > requirements.txt`
 1. Deactivate the virtual environment
    > `$ deactivate`
 
