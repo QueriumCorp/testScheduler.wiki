@@ -1,6 +1,8 @@
 # Testing System
 The testing system consists of five micro-services: testScheduler, testServer, testResult, testClean, and testMonitor. testScheduler, testResult, testClean, and testMonitor are designed to have only one instance of them. Currently, they all are hosted on ai00 (swProd00). On the other hand, we can run multiple instances of testServer. Currently, a testServer is running on ai03 (swProd03) with mma 12.2, and another testServer on ai00 (swProd00) with mma 11.2. 
 
+[Some implementation notes on the testing system can be found here.](https://docs.google.com/document/d/1EHvEFBe5vos0jt4-UA_k7Xwymz03KPtDzl77pp2fb3U/edit?usp=sharing).
+
 ## testScheduler
 When a user schedules a test, a row is added in the testSchedule table in UDB. testScheduler wakes up every `someMinute` and checks the testSchedule table for any row with the `schedule` status. `jira` field in the row indicates a test basis. The basis can be:
 
