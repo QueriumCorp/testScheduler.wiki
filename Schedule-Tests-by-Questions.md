@@ -5,7 +5,7 @@ To schedule a test based on questions, call the following Mathematica function
 Example:
 ```Mathematica
   scheduleTest[
-    <|"questions"->{"QUES-6048","QUES-11413","QUES-12850"}|>, 
+    <|"questions"->{"QUES-6048","QUES-11413","QUES-12850"(* unq not id *)}|>, 
     <|
       "name"->"testRunQuestion",
       "author"->"maria@querium.com",
