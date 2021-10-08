@@ -30,6 +30,9 @@ Follow these steps to create a systemd service for the test scheduler.
 * Make sure the service starts after system reboot
   > `$ sudo systemctl enable testScheduler`
 
+# Auto-Start on Boot 
+* Enable the server on boot
+  > `$ sudo systemctl enable testScheduler`
 
 # Service log
 * Check the log
