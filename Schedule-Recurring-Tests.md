@@ -68,7 +68,8 @@ scheduleTest[
       "author"->"rower.for.life@gmail.com",
       "gitBranch"->"dev",
       "rrule"->"FREQ=DAILY;INTERVAL=1;NEWSAMPLEON=TRUE",
-      "limitPaths"->5
+      "limitPaths"->5,
+      "mmaVersion"->"12.2"
     |>
   ]
 ```
