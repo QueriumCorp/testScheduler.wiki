@@ -8,7 +8,7 @@ Example:
     <|"questions"->{"QUES-6048","QUES-11413","QUES-12850"(* unq not id *)}|>, 
     <|
       "name"->"testRunQuestion",
-      "author"->"maria@querium.com",
+      "author"->"rower.for.life@gmail.com",
       "gitBranch"->"mr-dev",
       "gitHash"->"4889298c3218f2dc0ea231d07340b8f7dc5942d3",
       "limitPaths"->10,
